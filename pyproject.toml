@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flask-gravatar-ng"   # check this name is free on PyPI first
+dynamic = ["version"]
+description = "Small extension for Flask to make usage of Gravatar service easy (maintained fork)."
+readme = "README.rst"
+keywords = ["flask", "gravatar"]
+license = "BSD-3-Clause"
+license-files = ["LICENSE*"]
+authors = [
+    { name = "Alexander Zelenyak aka ZZZ", email = "zzz.sochi@gmail.com" },
+    { name = "Your Name" },
+]
+requires-python = ">=3.9"
+dependencies = ["Flask>=2.3"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Web Environment",
+    "Framework :: Flask",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Internet :: WWW/HTTP :: Dynamic Content",
+    "Topic :: Software Development :: Libraries :: Python Modules",
+]
+
+[project.urls]
+Homepage = "https://github.com/<you>/flask-gravatar-ng"
+Original = "https://github.com/zzzsochi/Flask-Gravatar"
+
+[project.optional-dependencies]
+tests = ["pytest>=7", "pytest-cov>=4"]
+docs = ["Sphinx"]
+
+[tool.setuptools]
+packages = ["flask_gravatar"]
+
+[tool.setuptools.dynamic]
+version = { attr = "flask_gravatar.version.__version__" }

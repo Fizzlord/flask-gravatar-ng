@@ -1,6 +1,16 @@
 Changes
 =======
 
+Version 0.6.0 (released 2026-12-18)
+----------------------------------
+
+- Fixed compatibility with Flask 3.x (removed use of ``_request_ctx_stack``
+  and ``_app_ctx_stack``).
+- Tested on Python 3.14.
+- Dropped support for Python 2 and Python < 3.9.
+- Replaced ``setup.py`` with ``pyproject.toml``.
+- Removed obsolete test dependencies (``pytest-pep8``, ``pytest-runner``).
+
 Version 0.5.0 (released 2018-01-05)
 
 - Try to read configuration values from application config if a context

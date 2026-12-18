@@ -2,6 +2,7 @@
  Flask Gravatar
 ================
 
+
 .. image:: https://img.shields.io/travis/zzzsochi/Flask-Gravatar.svg
         :target: https://travis-ci.org/zzzsochi/Flask-Gravatar
 
@@ -17,6 +18,22 @@
 .. image:: https://img.shields.io/github/license/zzzsochi/Flask-Gravatar.svg
         :target: https://github.com/zzzsochi/Flask-Gravatar/blob/master/LICENSE
 
+Update
+------
+.. note::
+
+   This is a maintained fork of `Flask-Gravatar
+   <https://github.com/zzzsochi/Flask-Gravatar>`_ by Alexander Zelenyak,
+   updated to work with Flask 3.x and Python 3.9 - 3.14.
+   The original project is no longer maintained.
+
+Installation
+------------
+
+.. code-block:: console
+
+   pip install git+https://github.com/<your-username>/flask-gravatar-ng.git
+
 About
 =====
 
@@ -25,12 +42,6 @@ This is small and simple integration `gravatar`_ into `flask`_.
 .. _flask: http://flask.pocoo.org
 .. _gravatar: http://gravatar.com
 
-Installation
-============
-
-Flask-Gravatar is on PyPI so all you need is: ::
-
-    pip install Flask-Gravatar
 
 Documentation
 =============

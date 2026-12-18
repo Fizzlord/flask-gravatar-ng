@@ -97,3 +97,10 @@ class TestGravatar(FlaskTestCase):
             assert gravatar.size == 300
             # allow runtime override
             assert g200 == gravatar('email@example.com', size=200)
+
+def test_import_without_removed_flask_stacks():
+    """Flask >= 2.3 / 3.0 removed _app_ctx_stack and _request_ctx_stack."""
+    import importlib
+    import flask_gravatar
+    importlib.reload(flask_gravatar)
+    assert hasattr(flask_gravatar, "Gravatar")
