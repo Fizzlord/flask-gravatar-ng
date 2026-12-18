@@ -12,7 +12,9 @@ license = "BSD-3-Clause"
 license-files = ["LICENSE*"]
 authors = [
     { name = "Alexander Zelenyak aka ZZZ", email = "zzz.sochi@gmail.com" },
-    { name = "Your Name" },
+]
+maintainers = [
+    { name = "Farhan Memon aka Fizzlord", email = "farhan.92002@gmail.com" },
 ]
 requires-python = ">=3.9"
 dependencies = ["Flask>=2.3"]
@@ -34,8 +36,9 @@ classifiers = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/<you>/flask-gravatar-ng"
+Homepage = "https://github.com/Fizzlord/flask-gravatar-ng"
 Original = "https://github.com/zzzsochi/Flask-Gravatar"
+Issues = "https://github.com/Fizzlord/flask-gravatar-ng/issues"
 
 [project.optional-dependencies]
 tests = ["pytest>=7", "pytest-cov>=4"]

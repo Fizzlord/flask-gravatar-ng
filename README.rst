@@ -2,51 +2,45 @@
  Flask Gravatar
 ================
 
+.. image:: https://github.com/Fizzlord/flask-gravatar-ng/actions/workflows/tests.yml/badge.svg
+        :target: https://github.com/Fizzlord/flask-gravatar-ng/actions
 
-.. image:: https://img.shields.io/travis/zzzsochi/Flask-Gravatar.svg
-        :target: https://travis-ci.org/zzzsochi/Flask-Gravatar
+.. image:: https://img.shields.io/pypi/v/flask-gravatar-ng.svg
+        :target: https://pypi.org/project/flask-gravatar-ng/
 
-.. image:: https://img.shields.io/coveralls/zzzsochi/Flask-Gravatar.svg
-        :target: https://coveralls.io/r/zzzsochi/Flask-Gravatar
+.. image:: https://img.shields.io/pypi/pyversions/flask-gravatar-ng.svg
+        :target: https://pypi.org/project/flask-gravatar-ng/
 
-.. image:: https://img.shields.io/github/tag/zzzsochi/Flask-Gravatar.svg
-        :target: https://github.com/zzzsochi/Flask-Gravatar/releases
+.. image:: https://img.shields.io/github/license/Fizzlord/flask-gravatar-ng.svg
+        :target: https://github.com/Fizzlord/flask-gravatar-ng/blob/master/LICENSE
 
-.. image:: https://img.shields.io/pypi/dm/Flask-Gravatar.svg
-        :target: https://pypi.python.org/pypi/Flask-Gravatar
-
-.. image:: https://img.shields.io/github/license/zzzsochi/Flask-Gravatar.svg
-        :target: https://github.com/zzzsochi/Flask-Gravatar/blob/master/LICENSE
-
-Update
-------
 .. note::
 
    This is a maintained fork of `Flask-Gravatar
    <https://github.com/zzzsochi/Flask-Gravatar>`_ by Alexander Zelenyak,
    updated to work with Flask 3.x and Python 3.9 - 3.14.
-   The original project is no longer maintained.
+   The original project has not been updated since 2018.
+   The import name is unchanged: ``from flask_gravatar import Gravatar``.
 
 Installation
-------------
+============
 
 .. code-block:: console
 
-   pip install git+https://github.com/<your-username>/flask-gravatar-ng.git
+   pip install flask-gravatar-ng
 
 About
 =====
 
-This is small and simple integration `gravatar`_ into `flask`_.
+This is a small and simple integration of `gravatar`_ into `flask`_.
 
-.. _flask: http://flask.pocoo.org
-.. _gravatar: http://gravatar.com
-
+.. _flask: https://flask.palletsprojects.com
+.. _gravatar: https://gravatar.com
 
 Documentation
 =============
 
-Initialize with flask application and default parameters: ::
+Initialize with your Flask application and default parameters: ::
 
     gravatar = Gravatar(app,
                         size=100,
@@ -58,25 +52,29 @@ Initialize with flask application and default parameters: ::
 
 Then in your template: ::
 
-    {{ 'zzz.sochi@gmail.com' | gravatar }}
+    {{ 'user@example.com' | gravatar }}
 
 Bigger and adult: ::
 
-    {{ 'zzz.sochi@gmail.com' | gravatar(size=200, rating='x') }}
+    {{ 'user@example.com' | gravatar(size=200, rating='x') }}
 
 Parameters
 ----------
 
-All parameters are described in `gravatar documentation`_.
+All parameters are described in the `gravatar documentation`_.
 
-.. _gravatar documentation:  http://gravatar.com/site/implement/images
+.. _gravatar documentation: https://docs.gravatar.com/
 
 Testing
 =======
-Running the test suite is as simple as: ::
 
-    python setup.py test
+Install the test dependencies and run the suite: ::
 
-or, to also show code coverage: ::
+    pip install -e ".[tests]"
+    python -m pytest
 
-    ./run-tests.sh
+Changelog and license
+=====================
+
+See `CHANGES.rst <https://github.com/Fizzlord/flask-gravatar-ng/blob/master/CHANGES.rst>`_.
+Released under the Revised BSD License; see ``LICENSE``.

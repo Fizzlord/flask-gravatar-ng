@@ -1,8 +1,9 @@
-===================================
- Flask-Gravatar v0.5.0 is released
-===================================
+=======================================
+ Flask-Gravatar-NG v0.6.0 is released
+=======================================
 
-Flask-Gravatar v0.5.0 was released on January 5, 2018.
+Flask-Gravatar-NG v0.6.0 was released on December 18, 2026.
+It is a maintained fork of Flask-Gravatar by Alexander Zelenyak.
 
 About
 -----
@@ -12,25 +13,20 @@ Small extension for Flask to make usage of Gravatar service easy.
 What's new
 ----------
 
-- Try to read configuration values from application config if a context
-  is available otherwise return an instance config or extension default.
-  (pull #23)
-- Package refresh - testing Python 3.6, fixed links, and much more.
-  (pull #22)
+- Fixed compatibility with Flask 3.x (removed use of ``_request_ctx_stack``
+  and ``_app_ctx_stack``).
+- Tested on Python 3.9 - 3.14.
+- Dropped support for Python 2 and Python < 3.9.
+- Replaced ``setup.py`` with ``pyproject.toml``.
 
 Installation
 ------------
 
-   $ pip install Flask-Gravatar==0.5.0
-
-Documentation
--------------
-
-   http://flask-gravatar.readthedocs.io/en/v0.5.0
+   $ pip install flask-gravatar-ng
 
 Homepage
 --------
 
-   https://github.com/zzzsochi/flask-gravatar
+   https://github.com/Fizzlord/flask-gravatar-ng
 
-Happy hacking and thanks for choosing Flask-Gravatar.
+Based on Flask-Gravatar: https://github.com/zzzsochi/flask-gravatar
